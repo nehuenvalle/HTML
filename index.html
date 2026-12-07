@@ -1,10 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
-<link rel="stylesheet" href ="./style.css"
-<head></head>
-<h1>Cómo hacer las mejores empanadas</h1>
-<h2>Empanadas de carne</h2>
-<h3>Ingredientes:</h3>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Turno Médico</title>
+</head>
+<body>
+    <header>
+        <h1>Centro Médico - Reserva de Turnos</h1>
+    </header>
 
-<h2>Empanadas de Jamón y queso</h2>
-<h3>Ingredientes:</h3>
+    <main>
+        <article>
+            <h2>Introducción</h2>
+            <p>Hola a todos, esto es una introducción a nuestra página de atención y reserva de turnos.</p>
+        </article>
+
+        <section>
+            <h2>Contacto y ubicación</h2>
+            <p>Encuéntranos en el mapa para acercarte o comunicarte con nosotros.</p>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243.13513149432316!2d-57.93493511651439!3d-34.925934589681184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e8a0e9e2882f%3A0xad5481438c932b20!2sPlaza%20Espa%C3%B1a!5e0!3m2!1ses-419!2sar!4v1796658406770!5m2!1ses-419!2sar"
+                width="400"
+                height="250"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/0iVlSNpq8i8?si=3f0utlaZIwviunFD"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <section>
+            <div class = "caja-turno">
+                <h2>Reserva de Turno Médico</h2>
+                <form method="post">
+                    <div>
+                        <label for="nombre-paciente">Nombre del Paciente:</label>
+                        <input type="text" id="nombre-paciente" name="nombre_paciente" required>
+                    </div>
+    
+                    <div>
+                        <label for="email-paciente">Correo electrónico:</label>
+                        <input type="email" id="email-paciente" name="email_paciente" required>
+                    </div>
+    
+                    <div>
+                        <label for="fecha-turno">Día del turno:</label>
+                        <input type="date" id="fecha-turno" name="fecha_turno" required>
+                    </div>
+    
+                    <fieldset>
+                        <legend>Seleccione el horario de atención:</legend>
+                        <input type="radio" id="turno-manana" name="horario" value="Mañana" checked>
+                        <label for="turno-manana">Mañana</label>
+    
+                        <input type="radio" id="turno-tarde" name="horario" value="Tarde">
+                        <label for="turno-tarde">Tarde</label>
+                    </fieldset>
+    
+                    <button type="submit">Solicitar Turno</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Página de aterrizaje - Práctica de HTML inicial</p>
+    </footer>
+</body>
+</html>
